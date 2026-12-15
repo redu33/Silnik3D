@@ -1,0 +1,15 @@
+cmake-build-*/
+build/
+out/
+.idea/
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.pdb
+.DS_Store
+Thumbs.db
