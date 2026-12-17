@@ -11,7 +11,13 @@ add_subdirectory(external/glfw)
 
 find_package(OpenGL REQUIRED)
 
-add_executable(Silnik3D main.cpp)
+add_executable(Silnik3D src/main.cpp
+        src/Engine.cpp
+        src/Engine.h
+        src/PrimitiveRenderer.cpp
+        src/PrimitiveRenderer.h
+        src/Cube.cpp
+        src/Cube.h)
 
 target_include_directories(Silnik3D PRIVATE external/glm)
 
